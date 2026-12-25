@@ -1,0 +1,91 @@
+country,survey_year,age,domain,percent
+Democratic Republic of the Congo,2017-18,2-4,Any difficulty,7
+Central African Republic,2018-19,2-4,Any difficulty,15
+Chad,2019,2-4,Any difficulty,10
+Sao Tome and Principe,2019,2-4,Any difficulty,5
+The Gambia,2018,2-4,Any difficulty,5
+Ghana,2017-18,2-4,Any difficulty,11
+Guinea-Bissau,2018-19,2-4,Any difficulty,5
+Sierra Leone,2017,2-4,Any difficulty,7
+Togo,2017,2-4,Any difficulty,8
+Democratic Republic of the Congo,2017-18,2-4,Learning,3
+Central African Republic,2018-19,2-4,Learning,7
+Chad,2019,2-4,Learning,4
+Sao Tome and Principe,2019,2-4,Learning,2
+The Gambia,2018,2-4,Learning,2
+Ghana,2017-18,2-4,Learning,4
+Guinea-Bissau,2018-19,2-4,Learning,0.2
+Sierra Leone,2017,2-4,Learning,3
+Togo,2017,2-4,Learning,2
+Democratic Republic of the Congo,2017-18,2-4,Communicating,2
+Central African Republic,2018-19,2-4,Communicating,5
+Chad,2019,2-4,Communicating,4
+Sao Tome and Principe,2019,2-4,Communicating,1
+The Gambia,2018,2-4,Communicating,1
+Ghana,2017-18,2-4,Communicating,1
+Guinea-Bissau,2018-19,2-4,Communicating,0.2
+Sierra Leone,2017,2-4,Communicating,2
+Togo,2017,2-4,Communicating,2
+Democratic Republic of the Congo,2017-18,2-4,Hearing,1
+Central African Republic,2018-19,2-4,Hearing,1
+Chad,2019,2-4,Hearing,1
+Sao Tome and Principe,2019,2-4,Hearing,0.2
+The Gambia,2018,2-4,Hearing,0.2
+Ghana,2017-18,2-4,Hearing,0.1
+Guinea-Bissau,2018-19,2-4,Hearing,0.1
+Sierra Leone,2017,2-4,Hearing,0.1
+Togo,2017,2-4,Hearing,0.3
+Democratic Republic of the Congo,2017-18,2-4,Seeing,1
+Central African Republic,2018-19,2-4,Seeing,1
+Chad,2019,2-4,Seeing,1
+Sao Tome and Principe,2019,2-4,Seeing,0.2
+The Gambia,2018,2-4,Seeing,0.1
+Ghana,2017-18,2-4,Seeing,0.1
+Guinea-Bissau,2018-19,2-4,Seeing,0.3
+Sierra Leone,2017,2-4,Seeing,0.1
+Togo,2017,2-4,Seeing,0.4
+Democratic Republic of the Congo,2017-18,5-17,Any difficulty,20
+Central African Republic,2018-19,5-17,Any difficulty,31
+Chad,2019,5-17,Any difficulty,29
+Sao Tome and Principe,2019,5-17,Any difficulty,20
+The Gambia,2018,5-17,Any difficulty,10
+Ghana,2017-18,5-17,Any difficulty,21
+Guinea-Bissau,2018-19,5-17,Any difficulty,16
+Sierra Leone,2017,5-17,Any difficulty,23
+Togo,2017,5-17,Any difficulty,21
+Democratic Republic of the Congo,2017-18,5-17,Learning,1
+Central African Republic,2018-19,5-17,Learning,4
+Chad,2019,5-17,Learning,1
+Sao Tome and Principe,2019,5-17,Learning,3
+The Gambia,2018,5-17,Learning,2
+Ghana,2017-18,5-17,Learning,5
+Guinea-Bissau,2018-19,5-17,Learning,0.3
+Sierra Leone,2017,5-17,Learning,2
+Togo,2017,5-17,Learning,2
+Democratic Republic of the Congo,2017-18,5-17,Communicating,0.4
+Central African Republic,2018-19,5-17,Communicating,2
+Chad,2019,5-17,Communicating,1
+Sao Tome and Principe,2019,5-17,Communicating,0.5
+The Gambia,2018,5-17,Communicating,1
+Ghana,2017-18,5-17,Communicating,1
+Guinea-Bissau,2018-19,5-17,Communicating,0.2
+Sierra Leone,2017,5-17,Communicating,0.5
+Togo,2017,5-17,Communicating,1
+Democratic Republic of the Congo,2017-18,5-17,Hearing,0.2
+Central African Republic,2018-19,5-17,Hearing,1
+Chad,2019,5-17,Hearing,0.3
+Sao Tome and Principe,2019,5-17,Hearing,1
+The Gambia,2018,5-17,Hearing,0.07
+Ghana,2017-18,5-17,Hearing,0.3
+Guinea-Bissau,2018-19,5-17,Hearing,0.1
+Sierra Leone,2017,5-17,Hearing,0.2
+Togo,2017,5-17,Hearing,0.5
+Democratic Republic of the Congo,2017-18,5-17,Seeing,0.4
+Central African Republic,2018-19,5-17,Seeing,1
+Chad,2019,5-17,Seeing,0.3
+Sao Tome and Principe,2019,5-17,Seeing,1
+The Gambia,2018,5-17,Seeing,0.4
+Ghana,2017-18,5-17,Seeing,0.5
+Guinea-Bissau,2018-19,5-17,Seeing,0.1
+Sierra Leone,2017,5-17,Seeing,0.2
+Togo,2017,5-17,Seeing,1

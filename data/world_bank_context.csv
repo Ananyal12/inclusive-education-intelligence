@@ -1,0 +1,55 @@
+country,iso3,year,indicator,value
+Central African Republic,CAF,2017,education_spending_pct_gdp,1.753650139
+Central African Republic,CAF,2017,gdp_per_capita_usd,632.477111370894
+Central African Republic,CAF,2018,education_spending_pct_gdp,1.565875968
+Central African Republic,CAF,2018,gdp_per_capita_usd,683.20821633537
+Central African Republic,CAF,2019,education_spending_pct_gdp,1.767920746
+Central African Republic,CAF,2019,gdp_per_capita_usd,674.083493585216
+Democratic Republic of the Congo,COD,2017,education_spending_pct_gdp,1.47362005710602
+Democratic Republic of the Congo,COD,2017,gdp_per_capita_usd,431.052559128788
+Democratic Republic of the Congo,COD,2018,education_spending_pct_gdp,
+Democratic Republic of the Congo,COD,2018,gdp_per_capita_usd,518.169626875371
+Democratic Republic of the Congo,COD,2019,education_spending_pct_gdp,
+Democratic Republic of the Congo,COD,2019,gdp_per_capita_usd,504.00419142286
+Ghana,GHA,2017,education_spending_pct_gdp,3.53362989425659
+Ghana,GHA,2017,gdp_per_capita_usd,2012.28662641265
+Ghana,GHA,2018,education_spending_pct_gdp,3.8861300945282
+Ghana,GHA,2018,gdp_per_capita_usd,2195.32166016377
+Ghana,GHA,2019,education_spending_pct_gdp,3.153071148
+Ghana,GHA,2019,gdp_per_capita_usd,2186.65822682613
+The Gambia,GMB,2017,education_spending_pct_gdp,2.459194451
+The Gambia,GMB,2017,gdp_per_capita_usd,642.522641296331
+The Gambia,GMB,2018,education_spending_pct_gdp,2.36543989181519
+The Gambia,GMB,2018,gdp_per_capita_usd,696.219806960615
+The Gambia,GMB,2019,education_spending_pct_gdp,2.808097033
+The Gambia,GMB,2019,gdp_per_capita_usd,738.186751987483
+Guinea-Bissau,GNB,2017,education_spending_pct_gdp,
+Guinea-Bissau,GNB,2017,gdp_per_capita_usd,783.123186602022
+Guinea-Bissau,GNB,2018,education_spending_pct_gdp,
+Guinea-Bissau,GNB,2018,gdp_per_capita_usd,808.531613218504
+Guinea-Bissau,GNB,2019,education_spending_pct_gdp,
+Guinea-Bissau,GNB,2019,gdp_per_capita_usd,746.902520844612
+Sierra Leone,SLE,2017,education_spending_pct_gdp,3.0150101184845
+Sierra Leone,SLE,2017,gdp_per_capita_usd,779.186007841728
+Sierra Leone,SLE,2018,education_spending_pct_gdp,4.46809005737305
+Sierra Leone,SLE,2018,gdp_per_capita_usd,845.914540460932
+Sierra Leone,SLE,2019,education_spending_pct_gdp,4.65362977981567
+Sierra Leone,SLE,2019,gdp_per_capita_usd,843.71251730417
+Sao Tome and Principe,STP,2017,education_spending_pct_gdp,5.87489986419678
+Sao Tome and Principe,STP,2017,gdp_per_capita_usd,1555.79477812888
+Sao Tome and Principe,STP,2018,education_spending_pct_gdp,5.62454986572266
+Sao Tome and Principe,STP,2018,gdp_per_capita_usd,1825.59971753966
+Sao Tome and Principe,STP,2019,education_spending_pct_gdp,6.105738651
+Sao Tome and Principe,STP,2019,gdp_per_capita_usd,1935.2931816596
+Chad,TCD,2017,education_spending_pct_gdp,1.8390200138092
+Chad,TCD,2017,gdp_per_capita_usd,854.46120040098
+Chad,TCD,2018,education_spending_pct_gdp,1.656855134
+Chad,TCD,2018,gdp_per_capita_usd,948.656629871231
+Chad,TCD,2019,education_spending_pct_gdp,1.800960301
+Chad,TCD,2019,gdp_per_capita_usd,893.336441643325
+Togo,TGO,2017,education_spending_pct_gdp,3.76526999473572
+Togo,TGO,2017,gdp_per_capita_usd,872.076408845752
+Togo,TGO,2018,education_spending_pct_gdp,4.09168004989624
+Togo,TGO,2018,gdp_per_capita_usd,942.480774393154
+Togo,TGO,2019,education_spending_pct_gdp,4.201496348
+Togo,TGO,2019,gdp_per_capita_usd,917.718016777619

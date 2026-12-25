@@ -1,0 +1,37 @@
+country,survey_year,level,status,percent
+Democratic Republic of the Congo,2017-18,Primary,With difficulties,74
+Democratic Republic of the Congo,2017-18,Primary,Without difficulties,78
+Democratic Republic of the Congo,2017-18,Lower secondary,With difficulties,21
+Democratic Republic of the Congo,2017-18,Lower secondary,Without difficulties,31
+Central African Republic,2018-19,Primary,With difficulties,71
+Central African Republic,2018-19,Primary,Without difficulties,74
+Central African Republic,2018-19,Lower secondary,With difficulties,10
+Central African Republic,2018-19,Lower secondary,Without difficulties,14
+Chad,2019,Primary,With difficulties,38
+Chad,2019,Primary,Without difficulties,45
+Chad,2019,Lower secondary,With difficulties,14
+Chad,2019,Lower secondary,Without difficulties,14
+Sao Tome and Principe,2019,Primary,With difficulties,84
+Sao Tome and Principe,2019,Primary,Without difficulties,89
+Sao Tome and Principe,2019,Lower secondary,With difficulties,37
+Sao Tome and Principe,2019,Lower secondary,Without difficulties,60
+The Gambia,2018,Primary,With difficulties,79
+The Gambia,2018,Primary,Without difficulties,81
+The Gambia,2018,Lower secondary,With difficulties,29
+The Gambia,2018,Lower secondary,Without difficulties,45
+Ghana,2017-18,Primary,With difficulties,80
+Ghana,2017-18,Primary,Without difficulties,82
+Ghana,2017-18,Lower secondary,With difficulties,36
+Ghana,2017-18,Lower secondary,Without difficulties,44
+Guinea-Bissau,2018-19,Primary,With difficulties,63
+Guinea-Bissau,2018-19,Primary,Without difficulties,70
+Guinea-Bissau,2018-19,Lower secondary,With difficulties,9
+Guinea-Bissau,2018-19,Lower secondary,Without difficulties,8
+Sierra Leone,2017,Primary,With difficulties,82
+Sierra Leone,2017,Primary,Without difficulties,82
+Sierra Leone,2017,Lower secondary,With difficulties,32
+Sierra Leone,2017,Lower secondary,Without difficulties,40
+Togo,2017,Primary,With difficulties,84
+Togo,2017,Primary,Without difficulties,94
+Togo,2017,Lower secondary,With difficulties,53
+Togo,2017,Lower secondary,Without difficulties,56

@@ -1,0 +1,81 @@
+country,survey_year,age,group_name,percent
+Democratic Republic of the Congo,2017-18,5-17,Total,20
+Central African Republic,2018-19,5-17,Total,31
+Chad,2019,5-17,Total,29
+Sao Tome and Principe,2019,5-17,Total,20
+The Gambia,2018,5-17,Total,10
+Guinea-Bissau,2018-19,5-17,Total,16
+Sierra Leone,2017,5-17,Total,23
+Togo,2017,5-17,Total,21
+Democratic Republic of the Congo,2017-18,5-17,Boys,20
+Central African Republic,2018-19,5-17,Boys,32
+Chad,2019,5-17,Boys,29
+Sao Tome and Principe,2019,5-17,Boys,21
+The Gambia,2018,5-17,Boys,12
+Guinea-Bissau,2018-19,5-17,Boys,16
+Sierra Leone,2017,5-17,Boys,24
+Togo,2017,5-17,Boys,21
+Democratic Republic of the Congo,2017-18,5-17,Girls,19
+Central African Republic,2018-19,5-17,Girls,31
+Chad,2019,5-17,Girls,29
+Sao Tome and Principe,2019,5-17,Girls,20
+The Gambia,2018,5-17,Girls,8
+Guinea-Bissau,2018-19,5-17,Girls,16
+Sierra Leone,2017,5-17,Girls,23
+Togo,2017,5-17,Girls,21
+Democratic Republic of the Congo,2017-18,5-17,Urban,18
+Central African Republic,2018-19,5-17,Urban,29
+Chad,2019,5-17,Urban,29
+Sao Tome and Principe,2019,5-17,Urban,19
+The Gambia,2018,5-17,Urban,10
+Guinea-Bissau,2018-19,5-17,Urban,16
+Sierra Leone,2017,5-17,Urban,22
+Togo,2017,5-17,Urban,22
+Democratic Republic of the Congo,2017-18,5-17,Rural,21
+Central African Republic,2018-19,5-17,Rural,33
+Chad,2019,5-17,Rural,29
+Sao Tome and Principe,2019,5-17,Rural,24
+The Gambia,2018,5-17,Rural,10
+Guinea-Bissau,2018-19,5-17,Rural,16
+Sierra Leone,2017,5-17,Rural,24
+Togo,2017,5-17,Rural,21
+Democratic Republic of the Congo,2017-18,5-17,Poorest,25
+Central African Republic,2018-19,5-17,Poorest,34
+Chad,2019,5-17,Poorest,31
+Sao Tome and Principe,2019,5-17,Poorest,29
+The Gambia,2018,5-17,Poorest,10
+Guinea-Bissau,2018-19,5-17,Poorest,16
+Sierra Leone,2017,5-17,Poorest,24
+Togo,2017,5-17,Poorest,19
+Democratic Republic of the Congo,2017-18,5-17,Second,21
+Central African Republic,2018-19,5-17,Second,32
+Chad,2019,5-17,Second,30
+Sao Tome and Principe,2019,5-17,Second,21
+The Gambia,2018,5-17,Second,10
+Guinea-Bissau,2018-19,5-17,Second,13
+Sierra Leone,2017,5-17,Second,24
+Togo,2017,5-17,Second,21
+Democratic Republic of the Congo,2017-18,5-17,Middle,17
+Central African Republic,2018-19,5-17,Middle,32
+Chad,2019,5-17,Middle,27
+Sao Tome and Principe,2019,5-17,Middle,20
+The Gambia,2018,5-17,Middle,11
+Guinea-Bissau,2018-19,5-17,Middle,19
+Sierra Leone,2017,5-17,Middle,25
+Togo,2017,5-17,Middle,23
+Democratic Republic of the Congo,2017-18,5-17,Fourth,16
+Central African Republic,2018-19,5-17,Fourth,34
+Chad,2019,5-17,Fourth,27
+Sao Tome and Principe,2019,5-17,Fourth,20
+The Gambia,2018,5-17,Fourth,10
+Guinea-Bissau,2018-19,5-17,Fourth,18
+Sierra Leone,2017,5-17,Fourth,24
+Togo,2017,5-17,Fourth,21
+Democratic Republic of the Congo,2017-18,5-17,Richest,18
+Central African Republic,2018-19,5-17,Richest,25
+Chad,2019,5-17,Richest,28
+Sao Tome and Principe,2019,5-17,Richest,13
+The Gambia,2018,5-17,Richest,9
+Guinea-Bissau,2018-19,5-17,Richest,16
+Sierra Leone,2017,5-17,Richest,19
+Togo,2017,5-17,Richest,22

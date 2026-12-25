@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Measuring child functioning",
+    "summary": "The UNICEF and Washington Group Child Functioning Module asks caregivers about difficulties in activities such as learning, communication, seeing and hearing. Age-specific questions support population estimates. The module does not diagnose intellectual disability or Down syndrome.",
+    "source": "UNICEF, Module on Child Functioning",
+    "url": "https://data.unicef.org/topic/child-disability/data-collection-tools/module-on-child-functioning/"
+  },
+  {
+    "title": "School attendance and participation",
+    "summary": "The UNICEF regional report compares attendance by functional difficulty status. Attendance measures access to schooling but does not establish whether a classroom is inclusive. The report notes that the surveys do not distinguish mainstream from specialized schools.",
+    "source": "UNICEF, In pursuit of education for all in West and Central Africa, chapter 4",
+    "url": "https://www.unicef.org/wca/media/8151/file/In-pursuit-of-education-for-all-full-report-EN.pdf"
+  },
+  {
+    "title": "Barriers to inclusive education",
+    "summary": "UNICEF describes stigma, discrimination, inaccessible buildings and a lack of accessible learning materials as barriers to inclusive education. Teacher preparation and accessible resources can help schools support diverse learners.",
+    "source": "UNICEF, Inclusive education",
+    "url": "https://www.unicef.org/education/inclusive-education"
+  },
+  {
+    "title": "Down syndrome and health needs",
+    "summary": "Down syndrome is a chromosomal condition. CDC identifies congenital heart defects and hearing loss among common associated health concerns. Health needs vary by person. Families should discuss appropriate assessment and care with their healthcare team.",
+    "source": "CDC, Down Syndrome",
+    "url": "https://www.cdc.gov/birth-defects/about/down-syndrome.html"
+  },
+  {
+    "title": "Family and financial support",
+    "summary": "UNICEF highlights the importance of financial support, accessible early childhood services and family involvement for children with disabilities. Support systems can help families manage costs and participate in education decisions.",
+    "source": "UNICEF, Reducing poverty through support for children with disabilities and their families",
+    "url": "https://www.unicef.org/eca/stories/reducing-poverty-through-support-children-disabilities-and-their-families"
+  },
+  {
+    "title": "Inclusive learning support",
+    "summary": "Inclusive teaching can use accessible materials, adapted teaching approaches and assistive technology. UNICEF emphasizes preparing teachers and involving parents and communities in making schools welcoming to learners with different needs.",
+    "source": "UNICEF, Inclusive education",
+    "url": "https://www.unicef.org/education/inclusive-education"
+  },
+  {
+    "title": "Education system barriers",
+    "summary": "UNICEF research in Cambodia identifies limited school capacity, gaps in teacher training and community perceptions as barriers to inclusive learning. These findings describe the Cambodian study context and cannot establish the causes of gaps in other countries.",
+    "source": "UNICEF Innocenti, Inclusive Education for Children with Disabilities in Cambodia",
+    "url": "https://www.unicef.org/innocenti/reports/inclusive-education-children-disabilities-cambodia"
+  }
+]
